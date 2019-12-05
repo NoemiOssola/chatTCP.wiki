@@ -1,4 +1,4 @@
-Come abbiamo visto nella scorsa esercitazione(che puoi trovare qui: [1](https://github.com/NoemiOssola/chatUDP) ) esistono due protocolli: l' UDP e il **TCP**.
+Come abbiamo visto nella scorsa esercitazione([CLICCA QUI](https://github.com/NoemiOssola/chatUDP) ) esistono due protocolli: l' UDP e il **TCP**.
 
 ***
 
